@@ -153,6 +153,39 @@
     </div>
   </section>
 
+  <!-- 3D PRINTED CRAFT -->
+  <section class="section craft" id="printed-craft">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="eyebrow">Crafted in form</span>
+        <h2>3D Printed Islamic Craft</h2>
+        <p>Calligraphy beyond the page &mdash; meaningful Islamic pieces shaped with care, made to be held, displayed, and gifted.</p>
+      </header>
+      <div class="craft-grid">
+        <article class="craft-item reveal">
+          <h3>Geometric Art</h3>
+          <p dir="rtl" lang="ar">زخرفة</p>
+          <p>Islamic geometric patterns and arabesque designs, 3D printed as decor pieces, wall art, and ornaments.</p>
+        </article>
+        <article class="craft-item reveal">
+          <h3>Calligraphy Pieces</h3>
+          <p dir="rtl" lang="ar">خط</p>
+          <p>Arabic calligraphy brought into 3D &mdash; names, ayat, and meaningful words crafted as display pieces.</p>
+        </article>
+        <article class="craft-item reveal">
+          <h3>Custom Gifts</h3>
+          <p dir="rtl" lang="ar">هدية</p>
+          <p>Personalised Islamic gifts for special occasions &mdash; thoughtful, unique, and made to order.</p>
+        </article>
+        <article class="craft-item reveal">
+          <h3>Custom Requests</h3>
+          <p dir="rtl" lang="ar">طلب خاص</p>
+          <p>Have an idea? Request a custom 3D printed Islamic craft &mdash; from lanterns and bookmarks to plaques and decor.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="section contact" id="contact">
     <div class="container">
@@ -167,8 +200,16 @@
           <input type="text" id="cName" name="name" required autocomplete="name" placeholder="e.g. Aisha Bint Imran">
         </div>
         <div class="form-row">
-          <label for="cText">Text to Write <small>(Arabic or English)</small></label>
-          <textarea id="cText" name="text" rows="3" required placeholder="A verse, a name, a du'a…"></textarea>
+          <label for="cType">Type of Request</label>
+          <select id="cType" name="type">
+            <option>Arabic Calligraphy</option>
+            <option>3D Printed Islamic Craft</option>
+            <option>Custom (describe below)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="cText">Your Request <small>(details)</small></label>
+          <textarea id="cText" name="text" rows="3" required placeholder="e.g. A verse or name in calligraphy, or a 3D printed Islamic piece such as a geometric lantern, Bismillah plaque, bookmark, or custom gift…"></textarea>
         </div>
         <div class="form-row">
           <label for="cEmail">Email</label>
